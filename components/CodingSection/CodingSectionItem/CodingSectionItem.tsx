@@ -20,6 +20,7 @@ export default function CodingSectionItem({ project, viewType }: Props) {
         <div className={styles.actions}>
           {!!(preview || project.siteLink) && (
             <Button
+              color="var(--accentColor4)"
               target={preview ? "_self" : "_blank"}
               href={
                 preview
@@ -34,7 +35,7 @@ export default function CodingSectionItem({ project, viewType }: Props) {
           {!!(!preview && project.githubLink) && (
             <Button
               target="_blank"
-              color="orange"
+              color="var(--accentColor)"
               href={project.githubLink}
               style="fill"
             >

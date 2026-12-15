@@ -1,6 +1,8 @@
 import { fetchDatabase } from "@/functions/fetchDatabase";
 import CodingSectionItem from "./CodingSectionItem/CodingSectionItem";
 import styles from "./CodingSection.module.css";
+import React from "react";
+import Divider from "../Divider/Divider";
 
 export default function CodingSection() {
   const response = fetchDatabase("code");
@@ -9,8 +11,11 @@ export default function CodingSection() {
   const codingProjects = data.toReversed();
   return (
     <section className={styles.section}>
-      {codingProjects.map((item) => (
-        <CodingSectionItem viewType="preview" key={item.title} project={item} />
+      {codingProjects.map((item, i) => (
+        <React.Fragment key={item.title}>
+          <CodingSectionItem viewType="preview" project={item} />
+          {i !== codingProjects.length - 1 && <Divider />}
+        </React.Fragment>
       ))}
     </section>
   );

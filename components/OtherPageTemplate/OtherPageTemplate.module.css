@@ -1,6 +1,4 @@
 .card {
-  background: url("/bg2.png");
-  border-image: var(--accentBorder);
   border-radius: 20px;
   width: 100%;
   flex: 1;
@@ -20,7 +18,25 @@
   left: 0;
   top: 0;
   padding: 15px;
+  scrollbar-width: auto;
+  scrollbar-color: var(--accentColor) var(--accentColor2); /* thumb color | track color */
 }
+/* 2. WebKit Fallback & Advanced Styling (Safari, older Chrome/Edge) */
+.cardInner::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.cardInner::-webkit-scrollbar-track {
+  background: var(--accentColor2);
+  border-radius: 100vw;
+}
+.cardInner::-webkit-scrollbar-thumb {
+  background: var(--accentColor);
+  border-radius: 100vw;
+  /* Optional: Creates a padded "floating" pill effect inside the track */
+  border: 2px solid #e2e8f0;
+}
+
 .page {
   display: flex;
   flex-direction: column;

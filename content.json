@@ -25,7 +25,7 @@
       "alt": "Digital art of Laios and Kabru from the manga Dungeon Meshi. They are laying in bed together with the light reflecting on them through a window. Laios is laying on Kabru and snoring; Kabru looks annoyed."
     },
     {
-      "url": "/art/Comic11.png",
+      "url": "/art/marcille_falin.png",
       "alt": "Digital art of Marcille and Falin from the manga Dungeon Meshi. Marcille is sitting in a dress in a flowery field of grass and can be seen in the center of a golden frame propped on the ground. Falin, also wearing a dress, is leaning in for a kiss."
     },
     {
@@ -33,8 +33,72 @@
       "alt": "Digital art of Laios and Kabru from the manga Dungeon Meshi. They are laying on the couch together."
     },
     {
-      "url": "/art/Illustration47.png",
-      "alt": "Digital art of Laios and Kabru from the manga Dungeon Meshi. They are in school uniforms; Laios is sitting at a desk and Kabru is standing next to him, hand on Laios's shoulder and staring intently."
+      "url": "/art/artfight_2025_1.png",
+      "alt": "Digital art of a pink haired girl wearing a pink T-shirt and green skirt sitting one leg up on a tall platform."
+    },
+    {
+      "url": "/art/artfight_2025_2.png",
+      "alt": "Digital art of an anthropomorphic deer woman tending to a garden. She stands by some bushes in front of a flowery hill and a cabin."
+    },
+    {
+      "url": "/art/artfight_2025_3.png",
+      "alt": "Digital art of a man in a satin purple suit and top hat, with a bubble for a head. He is juggling more bubbles under a spotlight."
+    },
+    {
+      "url": "/art/artfight_2025_4.png",
+      "alt": "Digital art of a black man with a green afro and green star shaped eyebrows. He is breakdancing, doing an upside down pose."
+    },
+    {
+      "url": "/art/artfight_2025_5.png",
+      "alt": "Digital art of a humanoid dragon man. He has dragon horns and a tail, long blond hair, and darker skin tone. He is wearing purple robes and a sun-shaped pendant. He is holding light in his palms."
+    },
+    {
+      "url": "/art/juan_twitch_icon.png",
+      "alt": "Digital art of a male goblin with curly brown hair wearing flesh colored face paint. He is peering his eye through a circle made with his fingers."
+    },
+    {
+      "url": "/art/marcille_print.png",
+      "alt": "Digital art of the character Marcille from the manga Dungeon Meshi. She is landing from a tall jump with both her arms in the air. There is a small dragon and a small sky fish flying around her."
+    },
+    {
+      "url": "/art/chiikawa_card.png",
+      "alt": "Digital art of Usagi, Chiikawa, and Hachiware from the manga Chiikawa. The image is set up as if ready to print a greeting card. The front of the card shows the three characters wearing cherry hats where all their stems are connected at one point. The border of the card front is filled with several drawings of various pastries and desserts. The back of the card shows the three characters posing, along with text that advertises the katchamari.com website."
+    },
+    {
+      "url": "/art/grace.png",
+      "alt": "Digital art of Ryland Grace from the movie Project Hail Mary. He is sitting with one knee up and his arm rested upon it. The background is just white."
+    },
+    {
+      "url": "/art/clementine.png",
+      "alt": "Digital art of a black woman with orange and brown hair, smiling and sitting on a bike with one leg kicked out. The bike has a basket that is filled with clementines. The background is a starry sunset."
+    },
+    {
+      "url": "/art/laios_kabru_eyes.png",
+      "alt": "Digital art of Laios and Kabru from the manga Dungeon Meshi. The composition is split in half, showing a close up of Laios's amber eyes at the top, and Kabru's sapphire eyes at the bottom."
+    },
+    {
+      "url": "/art/kabru_kiss_hand.png",
+      "alt": "Digital art of Kabru from the manga Dungeon Meshi. He is holding and kissing a hand as he looks up at its owner."
+    },
+    {
+      "url": "/art/vampire.png",
+      "alt": "Digital art of a vampiric woman looking back at the viewer, in front of a crescent blood moon. She is wearing a wine red gown and has black hair up in pigtails."
+    },
+    {
+      "url": "/art/kabru.png",
+      "alt": "Digital art of a Kabru from Dungeon Meshi. He is smiling down at the viewer with a mysterious, dark expression."
+    },
+    {
+      "url": "/art/laios.png",
+      "alt": "Digital art of Laios from Dungeon Meshi. The art is a headshot against a blue background. Laios is making a heart shape with his hands."
+    },
+    {
+      "url": "/art/phoenix.png",
+      "alt": "Digital art of Phoenix Wright from the videogame Ace Attorney. He is wearing a gray hoodie and smiling. The art is a headshot against a blue background with a pattern of sunflowers, tulips, and leaves against it."
+    },
+    {
+      "url": "/art/vgen_commission_1.png",
+      "alt": "Digital art of an original character, a green alien woman. She is winking, smiling, and aiming a futuristic gun toward the viewer. She is wearing white gloves and a shiny pink dress."
     }
   ],
   "code": [
@@ -161,52 +225,6 @@
         "JavaScript",
         "Modals",
         "Audio",
-        "Front end",
-        "Responsive"
-      ]
-    },
-    {
-      "title": "Portfolio site",
-      "thumbnail": {
-        "src": "/coding/portfolio-site.png",
-        "alt": "Screenshot of portfolio site"
-      },
-      "githubLink": "https://github.com/katchamari/portfolio-site",
-      "body": [
-        { "type": "heading", "content": ["Objective"] },
-        {
-          "type": "text",
-          "content": [
-            "I needed a website to showcase my programming and digital art portfolios. I really wanted to use NextJS with seamless page transitions."
-          ]
-        },
-        {
-          "type": "heading",
-          "content": ["Core features"]
-        },
-        {
-          "type": "list",
-          "content": [
-            "NextJS site done with TypeScript",
-            "Tabular navigation with NextJS routing",
-            "Page transitions and animations with Motion.js",
-            "All module css, no Tailwind",
-            "Display coding projects in a list, each with links to their own pages of content and media and tags",
-            "Display art pieces in grid, each popping up a larger image when clicking",
-            "Show skills, qualifications, bio, and provide download to resume"
-          ]
-        }
-      ],
-      "description": "My portfolio site. The one you're currently viewing! Done from scratch using NextJS and CSS modules.",
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "ReactJS",
-        "NextJS",
-        "Animations",
-        "Page Transitions",
-        "Motion.js",
         "Front end",
         "Responsive"
       ]
@@ -382,6 +400,46 @@
         "Responsive",
         "NodeJS script"
       ]
+    },
+    {
+      "title": "Fair Grounds - Coffee & Crafts",
+      "thumbnail": {
+        "src": "/coding/fair-grounds.jpg",
+        "alt": "Screenshot of Fair Grounds - Coffee & Crafts site"
+      },
+      "siteLink": "https://coffeeandcrafts.us/",
+      "body": [
+        { "type": "heading", "content": ["Objective"] },
+        {
+          "type": "text",
+          "content": [
+            "Designing and coding a simple website for a coffee shop that my friends started. The goal was a very simple website that cuts out fluff and gives you the information you need as efficiently as possible."
+          ]
+        },
+        {
+          "type": "heading",
+          "content": ["Core features"]
+        },
+        {
+          "type": "list",
+          "content": [
+            "Home page showing hours and location, a page that displays the full menu, merchandise page, and a page dedicated to displaying the shop's contact information.",
+            "Lightweight. Uses HTML and vanilla CSS and JavaScript, without the use of any frameworks or libraries to bloat the project. All images are optimized for web.",
+            "Fully responsive to all screen sizes"
+          ]
+        },
+        {
+          "type": "image",
+          "content": [
+            "/coding/fair-grounds/1.png",
+            "/coding/fair-grounds/2.png",
+            "/coding/fair-grounds/3.png",
+            "/coding/fair-grounds/4.png"
+          ]
+        }
+      ],
+      "description": "HTML, CSS, & JS website for a worker cooperative coffee shop located in Sacramento.",
+      "tags": ["HTML", "CSS", "JavaScript", "Lightweight", "Responsive"]
     }
   ]
 }

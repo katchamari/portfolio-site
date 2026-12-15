@@ -7,7 +7,7 @@ import { playClick } from "@/functions/sounds";
 interface ButtonProps extends ComponentProps {
   disabled?: boolean;
   style?: "fill" | "outline";
-  color?: "green" | "orange" | "transparent";
+  color?: string;
   action?: (_e: React.MouseEvent<HTMLButtonElement, MouseEvent>) => void;
   href?: string;
   // technically used for max-width property in css but is used to specify width in practice
@@ -29,26 +29,6 @@ export default function Button({
   target = "_self",
   disabled = false,
 }: ButtonProps) {
-  const getColor = (color: string) => {
-    switch (color) {
-      case "green":
-        return "var(--accentColor)";
-      case "orange":
-        return "var(--accentColor2)";
-      default:
-        return "transparent";
-    }
-  };
-  const getBg = (color: string) => {
-    switch (color) {
-      case "green":
-        return "url(/crayonbg1.svg)";
-      case "orange":
-        return "url(/crayonbg2.svg)";
-      default:
-        return "transparent";
-    }
-  };
   const padding = color === "transparent" ? { padding: 0 } : {};
 
   if (href) {
@@ -60,16 +40,13 @@ export default function Button({
         className={`${styles.button} ${styles[style]} ${className}`}
         style={{
           maxWidth: width,
-          borderColor: getColor(color),
-          color: getColor(color),
+          borderColor: color,
+          color: "var(--light)",
           ...padding,
         }}
       >
         <span className={styles.text}>{children}</span>
-        <span
-          className={styles.background}
-          style={{ background: getBg(color) }}
-        />
+        <span className={styles.background} style={{ background: color }} />
       </Link>
     );
   }
@@ -84,17 +61,14 @@ export default function Button({
       }}
       style={{
         maxWidth: width,
-        background: getBg("/crayonbg1.svg)"),
-        borderColor: getColor(color),
-        color: getColor(color),
+        background: color,
+        borderColor: color,
+        color: "var(--light)",
         ...padding,
       }}
     >
       <span className={styles.text}>{children}</span>
-      <span
-        className={styles.background}
-        style={{ background: getBg(color) }}
-      />
+      <span className={styles.background} style={{ background: color }} />
     </button>
   );
 }

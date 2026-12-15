@@ -4,15 +4,9 @@
   width: 100%;
   max-height: 1000px;
   height: 100%;
-  padding: 15px 0;
 }
 .windowMain {
-  border-image: var(--accentBorder);
-  background: url("/bg2.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  border-radius: 0 20px 20px 20px;
-  padding: 30px;
+  padding: 50px 30px 30px 30px;
 }
 .mainOuter {
   height: 100%;
@@ -28,4 +22,21 @@
   top: 0;
   overflow: auto;
   padding-right: 30px;
+  scrollbar-width: auto;
+  scrollbar-color: var(--accentColor) var(--accentColor2); /* thumb color | track color */
+}
+/* 2. WebKit Fallback & Advanced Styling (Safari, older Chrome/Edge) */
+.mainInner::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.mainInner::-webkit-scrollbar-track {
+  background: var(--accentColor2);
+  border-radius: 100vw;
+}
+.mainInner::-webkit-scrollbar-thumb {
+  background: var(--accentColor);
+  border-radius: 100vw;
+  /* Optional: Creates a padded "floating" pill effect inside the track */
+  border: 2px solid #e2e8f0;
 }

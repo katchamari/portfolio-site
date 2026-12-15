@@ -1,5 +1,6 @@
 "use client";
 import CodingSectionItem from "@/components/CodingSection/CodingSectionItem/CodingSectionItem";
+import Divider from "@/components/Divider/Divider";
 import GenericSection from "@/components/GenericSection/GenericSection";
 import { altLayout } from "@/functions/applyLayout";
 import { fetchDatabase } from "@/functions/fetchDatabase";
@@ -37,6 +38,7 @@ export default function Page() {
   return (
     <Fragment>
       <CodingSectionItem viewType="details" project={project} />
+      <Divider />
       {project.body.map((section, i) => (
         <GenericSection key={i} section={section} title={project.title} />
       ))}

@@ -1,10 +1,6 @@
-.skills {
-  display: grid;
+.aboutSection {
+  display: flex;
   gap: 15px;
-}
-@media only screen and (min-width: 992px) {
-  .skills {
-    grid-template-columns: 1fr 1fr;
-    gap: 5%;
-  }
+  align-items: center;
+  flex-direction: column;
 }

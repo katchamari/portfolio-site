@@ -1,19 +1,16 @@
-@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
-@font-face {
-  font-family: "CrayonEnFolieRegular";
-  src:
-    url("/webFonts/CrayonEnFolieRegular/font.woff2") format("woff2"),
-    url("/webFonts/CrayonEnFolieRegular/font.woff") format("woff");
-}
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&display=swap");
 
 :root {
-  font-size: 120%;
-  --accentColor: #55c52c;
-  --accentColor2: #f2ad4d;
+  font-size: 100%;
+  --background: #26276f;
+  --accentColor: #f0d044;
+  --accentColor2: #4043f0;
+  --accentColor3: #c83b44;
+  --accentColor4: #3db945;
   --lightColor: #f7f4eb;
   --errorColor: #f05c38;
-  --headingFont: "CrayonEnFolieRegular";
-  --bodyFont: "CrayonEnFolieRegular";
+  --headingFont: "Lilita One", sans-serif;
+  --bodyFont: "Lilita One", sans-serif;
   --accentBorder: url("/crayonborder1.svg") 20 / 20px round;
 }
 * {
@@ -23,10 +20,9 @@ body {
   margin: 0;
   padding: 0;
   height: 100vh;
-  background: url("/paper-bg.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
+  background: var(--background);
   font-family: var(--bodyFont);
+  color: var(--lightColor);
 }
 h1,
 h2,
@@ -35,7 +31,7 @@ h4,
 h5,
 h6 {
   font-family: var(--headingFont);
-  color: var(--accentColor);
+  font-weight: 400;
 }
 button {
   font-family: var(--headingFont);
@@ -67,21 +63,4 @@ img {
   min-height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr;
-}
-::-webkit-scrollbar {
-  width: 10px;
-}
-/* Track */
-::-webkit-scrollbar-track {
-  background: var(--accentColor);
-  border-radius: 30px;
-}
-/* Handle */
-::-webkit-scrollbar-thumb {
-  background: var(--accentColor2);
-  border-radius: 30px;
-}
-/* Handle on hover */
-::-webkit-scrollbar-thumb:hover {
-  background: #e6a243;
 }

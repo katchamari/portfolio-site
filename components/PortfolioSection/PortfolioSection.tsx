@@ -20,7 +20,7 @@ export default function PortfolioSection() {
   }, []);
   useEffect(() => {
     if (!artworks.length) return;
-    if (loadedCount >= artworks.length) setIsLoading(false);
+    setIsLoading(false);
   }, [loadedCount, artworks, setIsLoading]);
 
   if (!artworks.length) return <p>No items found.</p>;

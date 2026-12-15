@@ -1,5 +1,5 @@
 .button {
-  border: 1px solid #000;
+  border: 3px solid #000;
   border-radius: 10px;
   display: inline-block;
   padding: 10px 30px;
@@ -30,6 +30,7 @@
 .text {
   z-index: 1;
   position: relative;
+  transition: color 0.3s;
 }
 .button.outline {
   color: #000;

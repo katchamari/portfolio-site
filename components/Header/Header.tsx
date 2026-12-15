@@ -1,10 +1,11 @@
 import Link from "next/link";
 import styles from "./Header.module.css";
 import Container from "../Container/Container";
+import Image from "next/image";
 export default function Header() {
   return (
     <header className={styles.header}>
-      <h1>momie</h1>
+      <Image alt="logo" src="/logo.png" width={300} height={300} />
     </header>
   );
   return (

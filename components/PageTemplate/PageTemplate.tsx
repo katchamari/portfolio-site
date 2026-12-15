@@ -15,7 +15,11 @@ export default function PageTemplate({ children, pageName }: Props) {
   const navItems = [
     { href: "/", text: "Home", activePages: ["Home"] },
     { href: "/coding", text: "Coding", activePages: ["Coding"] },
-    { href: "/art", text: "Art", activePages: ["Art"] },
+    {
+      href: "/illustration",
+      text: "Illustration",
+      activePages: ["Illustration"],
+    },
   ];
   return (
     <Fragment>

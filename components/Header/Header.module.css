@@ -11,9 +11,5 @@
 .header {
   font-size: 2rem;
   text-align: center;
-  color: var(--accentColor);
-  background: url("/bg2.png");
-}
-.header h1 {
-  margin: 0;
+  padding: 15px 0 0 0;
 }
