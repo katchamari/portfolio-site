@@ -35,9 +35,6 @@
   font-size: inherit;
   font-family: inherit;
 }
-.navItem.mobile .navLink * {
-  border: none !important;
-}
 .navItem:not(:first-of-type) {
   border-radius: 10px 10px 0 0;
 }
@@ -49,15 +46,4 @@
 }
 .selectTab {
   flex: 1;
-}
-.desktop {
-  display: none;
-}
-@media only screen and (min-width: 768px) {
-  .desktop {
-    display: block;
-  }
-  .mobile {
-    display: none !important;
-  }
 }

@@ -2,7 +2,6 @@ import { ComponentProps } from "@/types/ComponentProps";
 
 import styles from "./Tabs.module.css";
 import Link from "next/link";
-import Input from "../Input/Input";
 import { ReactNode, useEffect, useState } from "react";
 import { FormProps } from "@/types/FormProps";
 import { useRouter } from "next/router";
@@ -46,7 +45,7 @@ export default function Tabs({ navItems, pageName }: Props) {
     <nav className={styles.navbar}>
       <ul className={styles.navList}>
         {navItems.map(({ activePages, href, text }, i) => {
-          const classes = [styles.desktop];
+          const classes = [];
           if (activePages.includes(pageName)) classes.push(styles.active);
           return navItem(
             classes.join(" "),
@@ -54,31 +53,12 @@ export default function Tabs({ navItems, pageName }: Props) {
             <Link
               onClick={playClick}
               href={href}
-              className={`${styles.navLink} ${styles.desktop}`}
+              className={`${styles.navLink}`}
             >
               {text}
             </Link>,
           );
         })}
-        {navItem(
-          `${styles.mobile} ${styles.active}`,
-          navItems.length,
-          <Input
-            className={`${styles.navLink}`}
-            type="select"
-            name="activeTab"
-            id="activeTab"
-            required={false}
-            setFormData={setTabData}
-            value={currentHref}
-            formData={tabData}
-            options={navItems.map(({ text, href, activePages }) => ({
-              label: text,
-              value: href,
-              selected: activePages.includes(pageName),
-            }))}
-          />,
-        )}
       </ul>
     </nav>
   );
