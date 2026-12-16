@@ -1,0 +1,12 @@
+services:
+  portfolio:
+    build: .
+    ports:
+      - "3000:3000"
+    networks:
+      - caddy_cloudflare
+    # env_file: .env
+    restart: unless-stopped
+networks:
+  caddy_cloudflare:
+    external: true
