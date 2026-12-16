@@ -1,0 +1,6 @@
+.link {
+  color: var(--accentColor);
+}
+.link:hover {
+  color: var(--accentColor4);
+}
