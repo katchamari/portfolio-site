@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Lilita+One&display=swap");
 
 :root {
-  font-size: 100%;
+  font-size: 80%;
   --background: #26276f;
   --accentColor: #f0d044;
   --accentColor2: #4043f0;
@@ -12,6 +12,11 @@
   --headingFont: "Lilita One", sans-serif;
   --bodyFont: "Lilita One", sans-serif;
   --accentBorder: url("/crayonborder1.svg") 20 / 20px round;
+}
+@media only screen and (min-width: 768px) {
+  :root {
+    font-size: 100%;
+  }
 }
 * {
   box-sizing: border-box;
