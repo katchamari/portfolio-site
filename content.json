@@ -103,7 +103,46 @@
   ],
   "code": [
     {
-      "title": "Birthday discord bot",
+      "title": "Matter.js Maze Game",
+      "siteLink": "https://katchamari.github.io/maze-game",
+      "thumbnail": {
+        "src": "/coding/maze-game/1.jpg",
+        "alt": "Screenshot of a browser based maze game"
+      },
+      "githubLink": "https://github.com/katchamari/maze-game",
+      "body": [
+        {
+          "type": "heading",
+          "content": ["Objective"]
+        },
+        {
+          "type": "text",
+          "content": [
+            "Using vanilla JavaScript and a 2d physics library called Matter.js to create a maze game."
+          ]
+        },
+        {
+          "type": "heading",
+          "content": ["Core features"]
+        },
+        {
+          "type": "list",
+          "content": [
+            "Random maze generation on page refresh",
+            "Detecting WASD input",
+            "2d physics integration with Matter.js for moving ball, maze walls, detecting wins, and fun win screen where all the maze walls collapse and the ball can freely move"
+          ]
+        },
+        {
+          "type": "image",
+          "content": ["/coding/maze-game/1.jpg", "/coding/maze-game/2.jpg"]
+        }
+      ],
+      "description": "Discord.js bot that sends out messages on the birthdays of server members. User birthdays as well as server timezone can be set via slash commands, and are stored in a MongoDB database that gets queried during a cron job.",
+      "tags": ["JavaScript", "Matter.js", "2D Physics", "Game", "CSS"]
+    },
+    {
+      "title": "Birthday Discord Bot",
       "siteLink": "https://discord.com/oauth2/authorize?client_id=1435100464348663890",
       "thumbnail": {
         "src": "/coding/discord.png",
@@ -159,7 +198,7 @@
       ]
     },
     {
-      "title": "Color guessing game",
+      "title": "Color Guessing Game",
       "siteLink": "https://katchamari.github.io/color-picker-game/",
       "thumbnail": {
         "src": "/coding/color-game.png",
@@ -226,7 +265,8 @@
         "Modals",
         "Audio",
         "Front end",
-        "Responsive"
+        "Responsive",
+        "Game"
       ]
     },
     {
@@ -280,7 +320,8 @@
         "Bootstrap",
         "PHP",
         "Responsive",
-        "Sliders"
+        "Sliders",
+        "Animations"
       ]
     },
     {
