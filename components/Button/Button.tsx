@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ComponentProps } from "@/types/ComponentProps";
 import { playClick } from "@/functions/sounds";
+import isHexColorLight from "@/functions/isHexColorLight";
 interface ButtonProps extends ComponentProps {
   disabled?: boolean;
   style?: "fill" | "outline";
@@ -30,18 +31,17 @@ export default function Button({
   disabled = false,
 }: ButtonProps) {
   const padding = color === "transparent" ? { padding: 0 } : {};
-
+  const fillLuminosity = isHexColorLight(color) ? "light" : "dark";
   if (href) {
     return (
       <Link
         onClick={playClick}
         target={target}
         href={href}
-        className={`${styles.button} ${styles[style]} ${className}`}
+        className={`${styles.button} ${styles[`${style}-${fillLuminosity}`]} ${className}`}
         style={{
           maxWidth: width,
           borderColor: color,
-          color: "var(--light)",
           ...padding,
         }}
       >
@@ -54,7 +54,7 @@ export default function Button({
     <button
       disabled={disabled}
       value={value}
-      className={`${styles.button} ${styles[style]} ${className}`}
+      className={`${styles.button} ${styles[`${style}-${fillLuminosity}`]} ${className}`}
       onClick={(e) => {
         playClick();
         action(e);
@@ -63,7 +63,6 @@ export default function Button({
         maxWidth: width,
         background: color,
         borderColor: color,
-        color: "var(--light)",
         ...padding,
       }}
     >

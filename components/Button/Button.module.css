@@ -14,8 +14,15 @@
   position: relative;
   overflow: hidden;
 }
-.button.fill {
+.button.fill-dark {
   color: var(--lightColor) !important;
+}
+.button.fill-light {
+  color: var(--background) !important;
+}
+.button.outline-dark,
+.button.outline-light {
+  color: var(--lightColor);
 }
 .background {
   position: absolute;
@@ -32,14 +39,15 @@
   position: relative;
   transition: color 0.3s;
 }
-.button.outline {
-  color: #000;
-}
-.button.outline:not(:hover) .background {
+.button.outline-dark:not(:hover) .background,
+.button.outline-light:not(:hover) .background {
   opacity: 0;
 }
-.button.outline:hover {
-  color: #fff !important;
+.button.outline-dark:hover {
+  color: var(--lightColor);
+}
+.button.outline-light:hover {
+  color: var(--background);
 }
 .button:disabled {
   opacity: 0.2;
