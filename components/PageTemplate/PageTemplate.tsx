@@ -24,7 +24,7 @@ export default function PageTemplate({ children, pageName }: Props) {
   return (
     <Fragment>
       <Head>
-        <title>{pageName} - momie&apos;s site</title>
+        <title>{pageName} - katchamari</title>
       </Head>
       <Container className={styles.window}>
         <Tabs pageName={pageName} navItems={navItems} />

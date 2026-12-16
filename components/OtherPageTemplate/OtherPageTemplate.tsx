@@ -21,7 +21,7 @@ export default function OtherPageTemplate({
   return (
     <React.Fragment>
       <Head>
-        <title>{pageName}- momie&apos;s site</title>
+        <title>{pageName}- katchamari</title>
       </Head>
       <Container width={width} className={styles.page}>
         <Button width="100px" color="transparent" action={() => router.back()}>
